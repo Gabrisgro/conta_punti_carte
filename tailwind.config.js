@@ -4,7 +4,7 @@ const token = (name) => `rgb(var(--${name}) / <alpha-value>)`;
 module.exports = {
   content: ['./src/**/*.{ts,tsx}'],
   presets: [require('nativewind/preset')],
-  // 'media' va in errore sul web con NativeWind 4: vedi src/hooks/useWebTheme.ts.
+  // 'media' va in errore sul web con NativeWind 4: vedi src/hooks/useAppTheme.ts.
   darkMode: 'class',
   theme: {
     extend: {
